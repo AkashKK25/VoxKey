@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoxKey</string>
+    <string name="ime_name">VoxKey Voice Keyboard</string>
+    <string name="subtype_en_us">English (VoxKey)</string>
+    <string name="subtype_multilingual">Multilingual (VoxKey)</string>
+
+    <!-- Setup screen -->
+    <string name="setup_title">VoxKey</string>
+    <string name="setup_subtitle">Voice typing that runs only on your phone. Your audio never leaves it.</string>
+
+    <string name="step_permission_title">1. Microphone</string>
+    <string name="step_permission_granted">Allowed</string>
+    <string name="step_permission_missing">Needed so the keyboard can hear you</string>
+    <string name="btn_grant_permission">Allow microphone</string>
+
+    <string name="step_model_title">2. Speech model</string>
+    <string name="model_section_hint">Pick one and download it once. After that it works offline.</string>
+    <string name="btn_import_model">Import from file</string>
+    <string name="switch_wifi_only">Download on Wi-Fi only</string>
+
+    <string name="step_ime_title">3. Turn on the keyboard</string>
+    <string name="btn_enable_ime">Turn on VoxKey</string>
+    <string name="btn_select_ime">Switch to VoxKey</string>
+
+    <string name="test_box_hint">Tap here, switch to VoxKey and try it...</string>
+
+    <string name="section_extras">Keyboard</string>
+    <string name="switch_haptics">Vibrate on key press</string>
+
+    <string name="credits">Speech models by NVIDIA, OpenAI and Moonshine AI, run with Sherpa-ONNX.</string>
+
+    <!-- Model cards -->
+    <string name="model_action_download">Download</string>
+    <string name="model_action_cancel">Cancel</string>
+    <string name="model_action_retry">Retry</string>
+    <string name="model_action_resume">Resume</string>
+    <string name="model_action_use">Use</string>
+    <string name="model_action_remove">Remove</string>
+    <string name="model_chip_active">In use</string>
+    <string name="model_state_waiting_network">Waiting for network…</string>
+    <string name="model_state_waiting_wifi">Waiting for Wi-Fi…</string>
+    <string name="model_state_retrying">Connection lost, trying again shortly…</string>
+    <string name="model_state_starting">Starting…</string>
+    <string name="model_state_unpacking">Unpacking…</string>
+    <string name="model_state_finishing">Finishing…</string>
+    <string name="model_state_paused">Paused at %1$s of %2$s. You can resume later.</string>
+    <string name="model_state_installed">Ready to use · %1$s on this phone</string>
+    <string name="model_state_not_installed">%1$s download</string>
+    <string name="model_state_other_active">Another download is running</string>
+    <string name="model_meta">%1$s · uses about %2$s of memory</string>
+    <string name="model_progress">%1$s of %2$s</string>
+    <string name="model_progress_speed">%1$s of %2$s · %3$s/s · %4$s</string>
+    <string name="model_eta_seconds">%1$d s left</string>
+    <string name="model_eta_minutes">%1$d min left</string>
+    <string name="storage_line">Models and downloads use %1$s · %2$s free on this phone</string>
+    <string name="ime_status_active">VoxKey is your active keyboard</string>
+    <string name="ime_status_enabled">Turned on. Switch to it whenever you type.</string>
+    <string name="ime_status_off">Not turned on yet</string>
+    <string name="perm_open_settings">Open app settings</string>
+    <string name="perm_denied_forever">Microphone access is blocked. Allow it in the app settings.</string>
+    <string name="import_working">Importing… keep this screen open</string>
+    <string name="import_unpacking">Unpacking… %1$s</string>
+    <string name="import_done">Imported %1$s</string>
+    <string name="import_failed">Import failed: %1$s</string>
+    <string name="model_confirm_remove_title">Remove %1$s?</string>
+    <string name="model_confirm_remove_message">It can be downloaded again later.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Model downloads</string>
+    <string name="notif_channel_desc">Shows progress while a speech model downloads</string>
+    <string name="notif_downloading">Downloading %1$s</string>
+    <string name="notif_unpacking">Unpacking %1$s</string>
+    <string name="notif_done">%1$s is ready</string>
+    <string name="notif_failed">Download failed: %1$s</string>
+    <string name="notif_cancel">Cancel</string>
+
+    <!-- Keyboard status text. Wording of ready/loading is intentional. -->
+    <string name="status_ready">Model Ready</string>
+    <string name="status_loading">Loading Model...</string>
+    <string name="status_listening">Listening...</string>
+    <string name="status_transcribing">Transcribing locally...</string>
+    <string name="status_no_model">Model not installed — tap Settings</string>
+    <string name="status_no_permission">Mic permission needed</string>
+    <string name="status_mic_unavailable">Microphone unavailable</string>
+    <string name="status_mic_stopped">Microphone stopped</string>
+    <string name="status_low_memory">Not enough memory for this model</string>
+    <string name="status_no_field">No text field to type into</string>
+    <string name="status_load_error">Load error: %1$s</string>
+    <string name="status_error">Error: %1$s</string>
+
+    <string name="hint_tap_or_hold">Tap or Hold</string>
+    <string name="hint_release_or_tap">Release or Tap</string>
+    <string name="hint_tap_to_stop">Tap to Stop</string>
+
+    <!-- Keys -->
+    <string name="key_space">Space</string>
+    <string name="key_apostrophe">\'</string>
+    <string name="key_quote">\"</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_qwerty">Letter keyboard</string>
+    <string name="cd_numbers">Numbers and symbols</string>
+    <string name="cd_dictate">Dictate</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_enter">Enter</string>
+    <string name="cd_shift">Shift</string>
+    <string name="cd_voice">Back to voice typing</string>
+</resources>

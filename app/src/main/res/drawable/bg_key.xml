@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/kb_key_pressed">
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:angle="270"
+                        android:endColor="@color/kb_key_bg"
+                        android:startColor="@color/kb_key_bg_hi" />
+                    <corners android:radius="12dp" />
+                </shape>
+            </item>
+            <!-- thin light line along the top edge -->
+            <item
+                android:left="10dp"
+                android:right="10dp"
+                android:height="1dp"
+                android:gravity="top">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/kb_key_highlight" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+</ripple>

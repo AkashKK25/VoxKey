@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark only. Used by the setup screen and the keyboard. -->
+    <style name="Theme.ParakeetVoiceKeyboard" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/kb_accent</item>
+        <item name="colorOnPrimary">@color/kb_on_accent</item>
+        <item name="colorPrimaryContainer">@color/kb_key_function</item>
+        <item name="colorOnPrimaryContainer">@color/kb_text_primary</item>
+        <item name="colorSecondary">@color/kb_accent</item>
+        <item name="colorOnSecondary">@color/kb_on_accent</item>
+        <item name="colorSecondaryContainer">@color/kb_key_function</item>
+        <item name="colorOnSecondaryContainer">@color/kb_text_primary</item>
+        <item name="colorError">@color/kb_error</item>
+        <item name="android:colorBackground">@color/kb_background</item>
+        <item name="colorSurface">@color/kb_surface</item>
+        <item name="colorOnSurface">@color/kb_text_primary</item>
+        <item name="colorSurfaceVariant">@color/kb_surface_hi</item>
+        <item name="colorOnSurfaceVariant">@color/kb_text_secondary</item>
+        <item name="colorOutline">@color/kb_divider</item>
+        <item name="colorOutlineVariant">@color/kb_divider</item>
+        <item name="android:windowBackground">@color/kb_background</item>
+        <item name="android:statusBarColor">@color/kb_background</item>
+        <item name="android:navigationBarColor">@color/kb_background</item>
+        <item name="android:textColorPrimary">@color/kb_text_primary</item>
+        <item name="android:textColorSecondary">@color/kb_text_secondary</item>
+    </style>
+</resources>

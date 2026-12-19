@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep Violet -->
+    <color name="kb_background">#090618</color>
+    <color name="kb_surface">#120D28</color>
+    <color name="kb_surface_hi">#1A1338</color>
+    <color name="kb_key_bg">#1C1538</color>
+    <color name="kb_key_bg_hi">#261C4B</color>
+    <color name="kb_key_function">#2B2158</color>
+    <color name="kb_key_pressed">#599B7BFF</color>
+    <color name="kb_accent">#9B7BFF</color>
+    <color name="kb_accent_hi">#B79EFF</color>
+    <color name="kb_accent_dark">#7556E0</color>
+    <color name="kb_on_accent">#120628</color>
+    <color name="kb_recording">#F2303F</color>
+    <color name="kb_recording_hi">#FF5A66</color>
+    <color name="kb_recording_glow">#55F2303F</color>
+    <color name="kb_ready">#3DDC84</color>
+    <color name="kb_busy">#FFC857</color>
+    <color name="kb_error">#FF6B76</color>
+    <color name="kb_text_primary">#F1EEFF</color>
+    <color name="kb_text_secondary">#A9A0D0</color>
+    <color name="kb_divider">#2A2150</color>
+    <color name="kb_key_highlight">#14FFFFFF</color>
+</resources>

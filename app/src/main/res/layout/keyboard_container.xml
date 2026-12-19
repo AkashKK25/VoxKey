@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Holds the voice keyboard and the letter/number keyboard on top of each other. The voice
+    keyboard is never removed from the layout (only made invisible), so the keyboard keeps
+    exactly the same height whichever one is showing.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/kb_background">
+
+    <include
+        android:id="@+id/voiceKeyboard"
+        layout="@layout/keyboard_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <com.parakeet.voicekeyboard.ime.FallbackKeyboardView
+        android:id="@+id/fallbackKeyboard"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+</FrameLayout>
